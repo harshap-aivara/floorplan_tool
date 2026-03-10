@@ -1,0 +1,24 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Local data / temp
+temp/
+storage/cache/
+storage/outputs/
+storage/uploads/
+
+# Generated input/output artifacts
+floorplan_auto_extractor/input/
+floorplan_auto_extractor/output/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp

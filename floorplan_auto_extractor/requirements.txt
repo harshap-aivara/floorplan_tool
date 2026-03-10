@@ -1,0 +1,8 @@
+opencv-python
+numpy
+pdf2image
+pillow
+shapely
+pandas
+pymupdf
+
